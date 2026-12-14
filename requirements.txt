@@ -1,0 +1,5 @@
+twine==6.2.0
+typing-extensions==4.15.0
+pluggy==1.6.0
+pytest==9.0.3
+requests==2.34.2
