@@ -7,7 +7,7 @@ Werkzeug==3.1.8
 markdown==3.10.2
 blinker==1.9.0
 pluggy==1.6.0
-twine==6.2.0
+twine==7.0.0
 pytest==9.0.3
 flake8==7.3.0
 pylint==4.0.5
